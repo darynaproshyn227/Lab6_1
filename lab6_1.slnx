@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab6_1/lab6_1.vcxproj" />
+  <Project Path="UnitTest6_1/UnitTest6_1.vcxproj" />
+</Solution>
